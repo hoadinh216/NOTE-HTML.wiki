@@ -1,3 +1,3 @@
 #NOTE HTML
-1. <dl>Đường dẫn sang CSS:</dl>
-         `link **href**="DanTri.css" **type**="text/css" **rel**="stylesheet"/>`
+1. Đường dẫn sang CSS:
+        *`link **href**="DanTri.css" **type**="text/css" **rel**="stylesheet"/>`
